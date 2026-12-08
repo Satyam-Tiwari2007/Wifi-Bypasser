@@ -2,14 +2,14 @@
 
 > **Educational Wi-Fi Security Assessment Tool**
 
-## Overview
+## Overview 
 
 WiFi Bypasser is an educational project designed to demonstrate common Wi-Fi security concepts and network authentication mechanisms in controlled, authorized environments. The project helps students and security enthusiasts understand how wireless networks operate and how security weaknesses can be identified during authorized assessments.
 
 **⚠️ Disclaimer:** This project is intended **only for educational purposes and authorized security testing**. Do **not** use it against networks or devices without explicit permission. The authors are not responsible for any misuse of this software.
 
 ---
-
+ 
 ## Features
 
 - Analyze wireless network information 
