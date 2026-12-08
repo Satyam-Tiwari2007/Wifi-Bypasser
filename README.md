@@ -12,7 +12,7 @@ WiFi Bypasser is an educational project designed to demonstrate common Wi-Fi sec
 
 ## Features
 
-- Analyze wireless network information
+- Analyze wireless network information 
 - Demonstrate Wi-Fi authentication workflows
 - Educational examples of wireless security concepts
 - Logging and reporting of assessment results
