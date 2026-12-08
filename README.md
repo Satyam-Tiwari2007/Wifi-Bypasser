@@ -16,7 +16,7 @@ WiFi Bypasser is an educational project designed to demonstrate common Wi-Fi sec
 - Demonstrate Wi-Fi authentication workflows
 - Educational examples of wireless security concepts
 - Logging and reporting of assessment results
-- Cross-platform implementation (where supported)
+- Cross-platform implementation (where supported) 
 
 ---
 
